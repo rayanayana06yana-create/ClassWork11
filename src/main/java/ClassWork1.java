@@ -18,7 +18,7 @@ class Student {
     }
 }
 
-public class ClassWork {
+public class ClassWork1 {
     public static void main(String[] args) {
 
         // List of integers
